@@ -26,7 +26,7 @@ body:where(.t-home){font-family:'DM Sans',sans-serif;background:var(--dark);colo
 :where(.t-home) .hero-sub{font-size:1.1rem;color:rgba(245,250,249,0.62);max-width:520px;line-height:1.8;margin-top:1.8rem;font-weight:300;animation:fadeUp 0.7s 0.2s ease both}
 :where(.t-home) .hero-actions{display:flex;gap:1rem;margin-top:2.5rem;flex-wrap:wrap;animation:fadeUp 0.7s 0.3s ease both}
 :where(.t-home) .hero-stats{display:flex;gap:3.5rem;margin-top:4.5rem;flex-wrap:wrap;animation:fadeUp 0.7s 0.4s ease both}
-:where(.t-home) .stat h3{font-family:'Space Mono',monospace;font-size:2rem;color:var(--teal);font-weight:700}
+:where(.t-home) .stat h3,:where(.t-home) .stat .count{font-family:'Space Mono',monospace;font-size:2rem;color:var(--teal);font-weight:700;margin:0}
 :where(.t-home) .stat p{font-size:0.8rem;color:var(--grey);margin-top:0.2rem;max-width:140px;line-height:1.4}
 :where(.t-home) .hero-inner{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4rem}
 :where(.t-home) .iphone-wrap{position:relative;z-index:1;flex-shrink:0}
@@ -86,7 +86,7 @@ body:where(.t-home){font-family:'DM Sans',sans-serif;background:var(--dark);colo
 :where(.t-home) .pcard.ft{border-color:var(--teal);background:rgba(0,212,170,0.06)}
 :where(.t-home) .pcard.ft::before{content:'MOST POPULAR';position:absolute;top:0;right:1.8rem;background:var(--teal);color:var(--dark);font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:0.15em;padding:0.25rem 0.65rem;border-radius:0 0 6px 6px;font-weight:700}
 :where(.t-home) .pplan{font-family:'Space Mono',monospace;font-size:0.78rem;letter-spacing:0.15em;color:var(--white);text-transform:uppercase;font-weight:700;margin-bottom:0.2rem}
-:where(.t-home) .ptagline{font-size:0.8rem;color:rgba(245,250,249,0.4);font-weight:300;margin-bottom:0.8rem}
+:where(.t-home) .ptagline{font-size:0.8rem;color:rgba(245,250,249,0.7);font-weight:300;margin-bottom:0.8rem}
 :where(.t-home) .pamt{font-size:2.8rem;font-weight:700;line-height:1}
 :where(.t-home) .pamt sup{font-size:1rem;font-weight:400;color:var(--grey);vertical-align:top;margin-top:0.6rem;display:inline-block}
 :where(.t-home) .pper{font-size:0.8rem;color:var(--grey);margin-top:0.3rem;margin-bottom:1.2rem}
@@ -296,7 +296,7 @@ body:where(.t-pricing){font-family:'DM Sans',sans-serif;background:var(--dark);c
 :where(.t-pricing) .pcard.featured::before{content:'MOST POPULAR';position:absolute;top:0;right:1.8rem;background:var(--teal);color:var(--dark);font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:0.15em;padding:0.25rem 0.65rem;border-radius:0 0 6px 6px;font-weight:700}
 :where(.t-pricing) .pcard.enterprise{border-color:rgba(0,212,170,0.2);background:rgba(0,212,170,0.03)}
 :where(.t-pricing) .pplan{font-family:'Space Mono',monospace;font-size:0.88rem;letter-spacing:0.15em;color:var(--white);text-transform:uppercase;font-weight:700;margin-bottom:0.3rem}
-:where(.t-pricing) .ptagline{font-size:0.82rem;color:rgba(245,250,249,0.45);font-weight:300;margin-bottom:1rem}
+:where(.t-pricing) .ptagline{font-size:0.82rem;color:rgba(245,250,249,0.7);font-weight:300;margin-bottom:1rem}
 :where(.t-pricing) .pamt{font-size:3rem;font-weight:700;line-height:1}
 :where(.t-pricing) .pamt sup{font-size:1rem;font-weight:400;color:var(--grey);vertical-align:top;margin-top:0.6rem;display:inline-block}
 :where(.t-pricing) .pamt.negotiated{font-size:1.6rem;color:var(--teal);padding-top:0.4rem}
@@ -323,7 +323,7 @@ body:where(.t-pricing){font-family:'DM Sans',sans-serif;background:var(--dark);c
 :where(.t-pricing) .faq-section .stag{font-family:'Space Mono',monospace;font-size:0.65rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--teal);display:block;margin-bottom:0.8rem}
 :where(.t-pricing) .faq-section h2{font-size:clamp(1.5rem,2.5vw,2rem);font-weight:700;margin-bottom:2.5rem}
 :where(.t-pricing) .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;max-width:900px}
-:where(.t-pricing) .faq-item h4{font-size:0.93rem;font-weight:700;margin-bottom:0.4rem;color:var(--white)}
+:where(.t-pricing) .faq-item h3{font-size:0.93rem;font-weight:700;margin-bottom:0.4rem;color:var(--white)}
 :where(.t-pricing) .faq-item p{font-size:0.85rem;color:rgba(245,250,249,0.5);line-height:1.7;font-weight:300}
 :where(.t-pricing) .cta-wrap{text-align:center;padding:5rem 4rem;background:#001f1a}
 :where(.t-pricing) .cta-box{max-width:640px;margin:0 auto;background:linear-gradient(135deg,rgba(0,212,170,0.08),rgba(0,48,43,0.3));border:1px solid rgba(0,212,170,0.2);border-radius:24px;padding:3rem}
@@ -428,7 +428,7 @@ body:where(.t-book){font-family:'DM Sans',sans-serif;background:var(--dark);colo
 :where(.t-book) .card-tag{font-family:'Space Mono',monospace;font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase}
 :where(.t-book) .card.teal .card-tag{color:var(--teal)}
 :where(.t-book) .card.harm .card-tag{color:var(--harm-accent)}
-:where(.t-book) .card h3{font-size:1.3rem;font-weight:700;line-height:1.2}
+:where(.t-book) .card h3,:where(.t-book) .card h2{font-size:1.3rem;font-weight:700;line-height:1.2}
 :where(.t-book) .card p{font-size:0.88rem;color:rgba(245,250,249,0.52);line-height:1.7;font-weight:300;flex:1}
 :where(.t-book) .card-btn{display:inline-flex;align-items:center;justify-content:center;padding:0.85rem 1.6rem;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:0.93rem;font-weight:700;text-decoration:none;transition:all 0.2s}
 :where(.t-book) .card.teal .card-btn{background:var(--teal);color:var(--dark)}
@@ -471,7 +471,7 @@ body:where(.t-blog){font-family:'DM Sans',sans-serif;background:var(--dark);colo
 :where(.t-blog) .blog-card{border:1px solid rgba(0,212,170,0.1);border-radius:14px;padding:2rem;background:rgba(0,212,170,0.02);text-decoration:none;transition:all 0.22s;display:flex;flex-direction:column;gap:0.8rem}
 :where(.t-blog) .blog-card:hover{border-color:rgba(0,212,170,0.3);transform:translateY(-4px);background:rgba(0,212,170,0.04)}
 :where(.t-blog) .blog-tag{font-family:'Space Mono',monospace;font-size:0.6rem;letter-spacing:0.15em;color:var(--teal);text-transform:uppercase}
-:where(.t-blog) .blog-card h3{font-size:1.05rem;font-weight:700;color:var(--white);line-height:1.4}
+:where(.t-blog) .blog-card h3,:where(.t-blog) .blog-card h2{font-size:1.05rem;font-weight:700;color:var(--white);line-height:1.4}
 :where(.t-blog) .blog-card p{font-size:0.85rem;color:rgba(245,250,249,0.5);line-height:1.65;font-weight:300;flex:1}
 :where(.t-blog) .blog-date{font-size:0.75rem;color:var(--grey);font-family:'Space Mono',monospace}
 :where(.t-blog) .blog-read{font-size:0.82rem;font-weight:600;color:var(--teal);margin-top:0.5rem}
@@ -810,14 +810,15 @@ footer{background:var(--deeper);border:0;padding-top:3.2rem;padding-bottom:2.4re
 .fbtn-harm{background:var(--cobalt);color:#fff}
 .fbtn-harm:hover{background:var(--cobalt-dark)}
 .fcopy{grid-column:1/-1;font-size:.78rem;color:var(--grey);line-height:1.6;text-align:left;padding-top:1rem}
-.fdom{opacity:.6}
+.fdom{opacity:1}
 @media(max-width:1024px){footer{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){footer{grid-template-columns:1fr}}
 
 /* ---------- Popup and form ---------- */
 .overlay{background:rgba(0,20,17,.8)}
 .popup{background:var(--card) !important;border:0 !important;border-radius:var(--r-card) !important;box-shadow:0 30px 80px rgba(0,0,0,.45)}
-.popup h2{text-transform:uppercase;font-weight:800;letter-spacing:-.01em;line-height:1.02;font-size:1.85rem}
+.popup h2,.popup .popup-title{text-transform:uppercase;font-weight:800;letter-spacing:-.01em;line-height:1.02;font-size:1.85rem;margin:0 0 0.4rem;color:inherit}
+.popup .popup-success{font-size:1.3rem;font-weight:700;margin:0 0 0.6rem;color:inherit}
 .popup-close{width:38px;height:38px;border-radius:50%;background:rgba(245,250,249,.07);color:var(--white);top:1rem;right:1rem;font-size:1.25rem}
 .popup-close:hover{background:rgba(245,250,249,.14)}
 .form-field label{color:rgba(245,250,249,.85);font-weight:700}
@@ -851,7 +852,7 @@ footer{background:var(--deeper);border:0;padding-top:3.2rem;padding-bottom:2.4re
 .t-home .hero-inner{grid-template-columns:minmax(0,1fr) auto}
 .t-home .hero-stats{gap:1rem;margin-top:3rem}
 .t-home .stat{border-radius:16px;padding:1.2rem 1.4rem;min-width:170px;box-shadow:none !important}
-.t-home .stat h3{font-family:'Space Mono',monospace;font-size:2.6rem;line-height:1;color:var(--teal)}
+.t-home .stat h3,.t-home .stat .count{font-family:'Space Mono',monospace;font-size:2.6rem;line-height:1;color:var(--teal);margin:0}
 .t-home .stat p{color:rgba(245,250,249,.78);font-size:.85rem;max-width:170px;margin-top:.45rem}
 .iphone{background:#0d1513 !important;padding:12px !important;box-shadow:0 30px 70px rgba(0,0,0,.45),0 0 60px rgba(0,212,170,.10) !important;transform:rotate(2deg)}
 .iphone-notch{background:#0d1513 !important}
@@ -877,7 +878,7 @@ footer{background:var(--deeper);border:0;padding-top:3.2rem;padding-bottom:2.4re
 .feat-grid{gap:1.1rem !important;background:none !important}
 .fc{padding:2rem 2rem 1.6rem;min-height:280px}
 .fc p,.hc p,.svc-card p{margin-bottom:1.2rem}
-.fc-num{font-family:'Space Mono',monospace;font-size:2.6rem !important;font-weight:700;letter-spacing:0 !important;color:var(--teal) !important;opacity:.4;margin-bottom:.6rem !important;line-height:1}
+.fc-num{font-family:'Space Mono',monospace;font-size:2.6rem !important;font-weight:700;letter-spacing:0 !important;color:var(--teal) !important;opacity:.8;margin-bottom:.6rem !important;line-height:1}
 .fc h3{font-size:1.4rem !important;font-weight:800 !important;text-transform:uppercase;line-height:1.05 !important;color:var(--white) !important;margin-bottom:.6rem !important}
 .fc p{color:rgba(245,250,249,.75) !important;font-weight:400 !important;font-size:.95rem !important}
 .hc,.svc-card{padding:1.7rem 1.7rem 1.4rem}
@@ -910,7 +911,7 @@ footer{background:var(--deeper);border:0;padding-top:3.2rem;padding-bottom:2.4re
 .feat-block{border:0 !important}
 .feat-block.dark-bg{background:var(--deep) !important}
 .feat-block.light-bg{background:var(--dark) !important}
-.feat-num{display:inline-block !important;font-size:2.3rem !important;font-weight:700;letter-spacing:0 !important;color:var(--teal) !important;opacity:.45;line-height:1}
+.feat-num{display:inline-block !important;font-size:2.3rem !important;font-weight:700;letter-spacing:0 !important;color:var(--teal) !important;opacity:.8;line-height:1}
 .feat-name,.feat-block.light-bg .feat-name{text-transform:uppercase;font-weight:800 !important;font-size:2rem;line-height:1.02 !important;color:var(--white) !important}
 .feat-name .card-link{display:inline;color:inherit}
 .feat-name .card-link::after{content:"";display:inline-block;vertical-align:middle;width:38px;height:38px;margin-left:.5rem;border-radius:50%;
@@ -956,14 +957,14 @@ footer{background:var(--deeper);border:0;padding-top:3.2rem;padding-bottom:2.4re
 .t-book .card.harm{background:linear-gradient(135deg,rgba(45,100,168,.22),rgba(45,100,168,.06)),var(--card) !important}
 .t-book .card.harm .card-btn{background:var(--cobalt) !important;color:#fff !important}
 .t-book .card.harm .card-btn:hover{background:var(--cobalt-dark) !important}
-.t-book .card h3{text-transform:uppercase;font-weight:800 !important;font-size:1.45rem !important;line-height:1.05 !important;color:var(--white)}
+.t-book .card h3,.t-book .card h2{text-transform:uppercase;font-weight:800 !important;font-size:1.45rem !important;line-height:1.05 !important;color:var(--white)}
 
 /* =================== BLOG =================== */
 .t-blog .page-hero{padding-top:9rem}
 .t-blog .page-hero p{color:rgba(245,250,249,.82);font-weight:400}
 .blog-grid{gap:1.1rem !important}
 .blog-card{min-height:280px;padding:2rem 2rem 1.6rem !important}
-.blog-card h3{font-size:1.25rem !important;font-weight:800 !important;line-height:1.18 !important;color:var(--white) !important}
+.blog-card h3,.blog-card h2{font-size:1.25rem !important;font-weight:800 !important;line-height:1.18 !important;color:var(--white) !important}
 .blog-card p{font-weight:400 !important;color:rgba(245,250,249,.75) !important}
 .blog-read{font-weight:800 !important;color:var(--teal) !important}
 
@@ -1019,7 +1020,7 @@ footer{background:var(--deeper);border:0;padding-top:3.2rem;padding-bottom:2.4re
 @media(max-width:900px){
   :where(.t-svc,.t-landing,.t-features,.t-harm,.t-pricing,.t-team,.t-book,.t-blog,.t-post) :where(.hero,.page-hero,.page,.blog-hero){padding-top:7.5rem}
   .t-home .stat{min-width:0;flex:1 1 140px}
-  .t-home .stat h3{font-size:2.1rem}
+  .t-home .stat h3,.t-home .stat .count{font-size:2.1rem}
   .feat-name{font-size:1.65rem}
   .t-home .brands{margin:0 0 1.5rem}
 }

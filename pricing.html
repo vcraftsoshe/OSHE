@@ -21,6 +21,7 @@
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Space+Mono:wght@400;700&display=swap">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <!-- Google Analytics -->
@@ -31,6 +32,83 @@
   gtag('js', new Date());
   gtag('config', 'G-87TYPWRP4N');
 </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What happens during a demo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We'll walk you through the platform based on your business and answer any questions you have, no obligation to sign up."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens after the demo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If you'd like to go ahead, the team will jump on an onboarding call with you to help get everything set up."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are the prices in NZD?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. All pricing is in New Zealand dollars and excludes GST."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What counts as a user?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A user is anyone with a login to the OSHE platform. Workers who sign in via QR code on site do not count as users."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is HARM consulting included in my OSHE subscription?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Launch and Growth include customised OHSM policies and procedures, onboarding, quarterly check-ins, ongoing support and advice, and incident investigation remote support. Extra consulting such as site reviews and Totika advisory work is available at member rates."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Enterprise pricing work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enterprise is priced by negotiation based on your organisation's size and needs. Get in touch with Vanessa to talk through what would work for you."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://oshe.co.nz/#oshe-software",
+  "name": "OSHE",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web, iOS, Android",
+  "url": "https://oshe.co.nz/oshe-features.html",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://oshe.co.nz/pricing.html",
+    "price": "179",
+    "priceCurrency": "NZD"
+  },
+  "provider": {
+    "@id": "https://oshe.co.nz/#organization"
+  }
+}
+</script>
 </head>
 <body class="t-pricing">
 <!-- DEMO POPUP -->
@@ -38,7 +116,7 @@
   <div class="popup">
     <button class="popup-close" onclick="closeTrialPopup()">&times;</button>
     <div class="ptag popup-tag">Free Demo</div>
-    <h2>Let's book your demo.</h2>
+    <p class="popup-title">Let's book your demo.</p>
     <p class="popup-sub">Fill in your details and we'll be in touch to set up a time within 12 hours.</p>
     <form id="trialForm" action="https://formspree.io/f/xojkdkve" method="POST">
       <input type="hidden" name="_subject" value="New Free Demo Request, OSHE">
@@ -53,7 +131,7 @@
       <button type="submit" class="popup-submit">Request My Free Demo</button>
     </form>
     <div class="success-msg" id="successMsg">
-      <h3>Request received!</h3>
+      <p class="popup-success">Request received!</p>
       <p>Thanks for your interest. Vanessa or the team will be in touch within 12 hours to set up your demo.</p>
     </div>
   </div>
@@ -166,15 +244,15 @@
   <p>Members get preferential rates on extra consulting. Larger HARM engagements are scoped based on what you actually need, talk to Vanessa for a clear picture of what is involved and what it will cost.</p>
   <div class="harm-cards">
     <div class="hc">
-      <h4><a href="services/hs-audits-and-reviews.html" class="card-link">Audits and Reviews</a></h4>
+      <h3><a href="services/hs-audits-and-reviews.html" class="card-link">Audits and Reviews</a></h3>
       <p>Priced per engagement based on organisation size and scope. Get in touch for a quote.</p>
     </div>
     <div class="hc">
-      <h4><a href="services/policy-and-procedure-writing.html" class="card-link">Policy and Procedure Writing</a></h4>
+      <h3><a href="services/policy-and-procedure-writing.html" class="card-link">Policy and Procedure Writing</a></h3>
       <p>Quoted per project. Depends on how many documents and how much existing material we have to work with.</p>
     </div>
     <div class="hc">
-      <h4><a href="services/one-to-one-with-vanessa.html" class="card-link">1:1 with Vanessa</a></h4>
+      <h3><a href="services/one-to-one-with-vanessa.html" class="card-link">1:1 with Vanessa</a></h3>
       <p>Fixed rate for a 60-minute session. Book directly via Calendly to see availability and confirm.</p>
     </div>
   </div>
@@ -187,27 +265,27 @@
   <h2>Good to know before you start.</h2>
   <div class="faq-grid">
     <div class="faq-item">
-      <h4>What happens during a demo?</h4>
+      <h3>What happens during a demo?</h3>
       <p>We'll walk you through the platform based on your business and answer any questions you have, no obligation to sign up.</p>
     </div>
     <div class="faq-item">
-      <h4>What happens after the demo?</h4>
+      <h3>What happens after the demo?</h3>
       <p>If you'd like to go ahead, the team will jump on an onboarding call with you to help get everything set up.</p>
     </div>
     <div class="faq-item">
-      <h4>Are the prices in NZD?</h4>
+      <h3>Are the prices in NZD?</h3>
       <p>Yes. All pricing is in New Zealand dollars and excludes GST.</p>
     </div>
     <div class="faq-item">
-      <h4>What counts as a user?</h4>
+      <h3>What counts as a user?</h3>
       <p>A user is anyone with a login to the OSHE platform. Workers who sign in via QR code on site do not count as users.</p>
     </div>
     <div class="faq-item">
-      <h4>Is HARM consulting included in my OSHE subscription?</h4>
+      <h3>Is HARM consulting included in my OSHE subscription?</h3>
       <p>Launch and Growth include customised OHSM policies and procedures, onboarding, quarterly check-ins, ongoing support and advice, and incident investigation remote support. Extra consulting such as site reviews and Totika advisory work is available at member rates.</p>
     </div>
     <div class="faq-item">
-      <h4>How does Enterprise pricing work?</h4>
+      <h3>How does Enterprise pricing work?</h3>
       <p>Enterprise is priced by negotiation based on your organisation's size and needs. Get in touch with Vanessa to talk through what would work for you.</p>
     </div>
   </div>

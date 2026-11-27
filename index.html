@@ -22,6 +22,7 @@
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Space+Mono:wght@400;700&display=swap">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <!-- Google Analytics -->
@@ -37,23 +38,13 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": [
-        "Organization",
-        "LocalBusiness"
-      ],
+      "@type": "Organization",
       "@id": "https://oshe.co.nz/#organization",
-      "name": "OSHE",
+      "name": "OSHE and HARM",
       "url": "https://oshe.co.nz/",
-      "logo": "https://oshe.co.nz/images/oshe-logo.png",
+      "logo": "https://oshe.co.nz/images/brand/oshe-wordmark.png",
       "email": "info@oshe.co.nz",
       "telephone": "0508 664 276",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "24/32 Turiwhatu Street",
-        "addressLocality": "Papamoa",
-        "addressRegion": "Bay of Plenty",
-        "addressCountry": "NZ"
-      },
       "areaServed": "New Zealand",
       "founder": {
         "@type": "Person",
@@ -74,34 +65,49 @@
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://oshe.co.nz/#oshe-software",
       "name": "OSHE",
       "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Web",
+      "operatingSystem": "Web, iOS, Android",
       "url": "https://oshe.co.nz/oshe-features.html",
       "description": "A DIY health and safety platform for New Zealand workplaces. Run contractor management, sign-in, incidents, inductions and documents yourself.",
       "offers": {
         "@type": "Offer",
         "url": "https://oshe.co.nz/pricing.html",
-        "priceCurrency": "NZD"
+        "price": "179",
+        "priceCurrency": "NZD",
+        "availability": "https://schema.org/InStock"
       },
       "provider": {
         "@id": "https://oshe.co.nz/#organization"
       }
     },
     {
-      "@type": "Service",
+      "@type": ["LocalBusiness", "ProfessionalService"],
+      "@id": "https://oshe.co.nz/#harm",
       "name": "HARM",
-      "serviceType": "Health and safety consulting",
-      "areaServed": "New Zealand",
+      "alternateName": "Hazard and Risk Management",
       "url": "https://oshe.co.nz/harm-services.html",
-      "description": "Specialist health and safety consultancy for New Zealand organisations, led by Vanessa Crafts, available without a full-time hire.",
-      "provider": {
+      "image": "https://oshe.co.nz/images/brand/harm-tagline.png",
+      "email": "info@oshe.co.nz",
+      "telephone": "0508 664 276",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "24/32 Turiwhatu Street",
+        "addressLocality": "Papamoa",
+        "addressRegion": "Bay of Plenty",
+        "addressCountry": "NZ"
+      },
+      "areaServed": "New Zealand",
+      "serviceType": "Health and safety consulting",
+      "parentOrganization": {
         "@id": "https://oshe.co.nz/#organization"
       }
     }
   ]
 }
 </script>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -173,7 +179,7 @@
   <div class="popup">
     <button class="popup-close" onclick="closeTrialPopup()">&times;</button>
     <div class="ptag" style="display:inline-block;margin-bottom:1rem;">Free Demo</div>
-    <h2>Let's book your demo.</h2>
+    <p class="popup-title">Let's book your demo.</p>
     <p class="popup-sub">Fill in your details and we'll be in touch to set up a time within 12 hours.</p>
     <form id="trialForm" action="https://formspree.io/f/xojkdkve" method="POST">
       <input type="hidden" name="_subject" value="New Free Demo Request">
@@ -208,7 +214,7 @@
       <button type="submit" class="popup-submit">Request My Free Demo</button>
     </form>
     <div class="success-msg" id="successMsg">
-      <h3>Request received!</h3>
+      <p class="popup-success">Request received!</p>
       <p>Thanks for your interest. Vanessa or the team will be in touch within 12 hours to set up your demo.</p>
     </div>
   </div>
@@ -281,16 +287,16 @@
         <a href="#how-it-works" class="btn btn-outline">See How It Works</a>
       </div>
       <div class="hero-stats">
-        <div class="stat"><h3 class="count" data-target="80" data-suffix="%">0%</h3><p>on average, increase in incidents reported</p></div>
-        <div class="stat"><h3 class="count" data-target="30" data-suffix="+">0+</h3><p>years combined H&amp;S experience</p></div>
-        <div class="stat"><h3 class="count-text">Free</h3><p>no-obligation demo</p></div>
+        <div class="stat"><p class="count" data-target="80" data-suffix="%">0%</p><p>on average, increase in incidents reported</p></div>
+        <div class="stat"><p class="count" data-target="30" data-suffix="+">0+</p><p>years combined H&amp;S experience</p></div>
+        <div class="stat"><p class="count-text">Free</p><p>no-obligation demo</p></div>
       </div>
     </div>
     <div class="iphone-wrap">
       <div class="iphone">
         <div class="iphone-notch"></div>
         <div class="iphone-screen">
-          <img src="images/app-screenshot.png" alt="OSHE health and safety app open on a phone">
+          <img src="images/app-screenshot.png" alt="OSHE health and safety app open on a phone" width="1320" height="2868" decoding="async">
         </div>
         <div class="iphone-btn"></div>
       </div>
@@ -316,7 +322,7 @@
   <h2 class="tt">Everything your site needs.<br>Nothing it doesn't.</h2>
   <p class="sub">9 core features. One platform. Works on any device and simple enough that your team will use it from day one.</p>
   <div class="feat-grid">
-    <div class="fc"><div class="fc-num">01</div><h3><a href="services/contractor-management-software-nz.html" class="card-link">Contractor Management</a></h3><p>Prequalification links, insurance and accreditation expiry tracking, and a full contractor register.</p></div>
+    <div class="fc"><div class="fc-num">01</div><h3><a href="services/contractor-management-software-nz.html" class="card-link">Contractor Management</a></h3><p>Prequalification links, insurance and accreditation expiry dates on the register, and a full contractor register.</p></div>
     <div class="fc"><div class="fc-num">02</div><h3><a href="services/qr-sign-in.html" class="card-link">QR Sign In and Out</a></h3><p>Workers and visitors scan a QR code with their phone camera. No app needed for site sign-in.</p></div>
     <div class="fc"><div class="fc-num">03</div><h3><a href="services/incident-reporting.html" class="card-link">Incident Reporting</a></h3><p>Workers flag incidents at sign-out. The right people notified instantly. Actions tracked to closure.</p></div>
   </div>
@@ -328,44 +334,44 @@
   <p class="trusted-label">Trusted By</p>
   <div style="overflow:hidden;width:100%;position:relative;">
     <div style="display:flex;align-items:center;gap:4rem;animation:scroll 52s linear infinite;width:max-content;">
-      <img src="images/clients/sabre-construction.png" alt="Sabre Construction" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/stroud-homes.png" alt="Stroud Homes" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/p3-earthworks.png" alt="P3 Earthworks" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/topdrill.png" alt="Topdrill" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/ddl-goodrick.png" alt="DDL and Goodrick Contracting" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/perry-geotech.png" alt="Perry Geotech" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/bmc.png" alt="BMC" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/pro-drill.png" alt="Pro Drill" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/reside-construction.png" alt="Reside Construction" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/homes-for-living.png" alt="Homes for Living" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/letts-construction.png" alt="Letts Construction" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/waikato-ready-mix.png" alt="Waikato Ready Mix" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/east-coast-civil.png" alt="East Coast Civil" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/just-cabins.png" alt="Just Cabins" style="height:44px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/jam-group.png" alt="JAM Group" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/manaaki-ora.png" alt="Manaaki Ora Trust" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/sabre-construction.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/stroud-homes.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/p3-earthworks.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/topdrill.png" alt="" aria-hidden="true" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/ddl-goodrick.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/perry-geotech.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/bmc.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/pro-drill.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/reside-construction.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/homes-for-living.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/letts-construction.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/waikato-ready-mix.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/east-coast-civil.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/just-cabins.png" alt="" aria-hidden="true" style="height:44px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/jam-group.png" alt="" aria-hidden="true" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
-      <img src="images/clients/manaaki-ora.png" alt="" aria-hidden="true" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);">
+      <img src="images/clients/sabre-construction.png" alt="Sabre Construction" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="257" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/stroud-homes.png" alt="Stroud Homes" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="229" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/p3-earthworks.png" alt="P3 Earthworks" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="317" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/topdrill.png" alt="Topdrill" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="71" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/ddl-goodrick.png" alt="DDL and Goodrick Contracting" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="478" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/perry-geotech.png" alt="Perry Geotech" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="268" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/bmc.png" alt="BMC" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="172" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/pro-drill.png" alt="Pro Drill" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="367" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/reside-construction.png" alt="Reside Construction" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="167" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/homes-for-living.png" alt="Homes for Living" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="309" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/letts-construction.png" alt="Letts Construction" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="214" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/waikato-ready-mix.png" alt="Waikato Ready Mix" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="332" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/east-coast-civil.png" alt="East Coast Civil" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="295" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/just-cabins.png" alt="Just Cabins" style="height:44px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="162" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/jam-group.png" alt="JAM Group" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="119" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/manaaki-ora.png" alt="Manaaki Ora Trust" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="104" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/sabre-construction.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="257" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/stroud-homes.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="229" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/p3-earthworks.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="317" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/topdrill.png" alt="" aria-hidden="true" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="71" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/ddl-goodrick.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="478" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/perry-geotech.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="268" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/bmc.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="172" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/pro-drill.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="367" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/reside-construction.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="167" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/homes-for-living.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="309" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/letts-construction.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="214" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/waikato-ready-mix.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="332" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/east-coast-civil.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="295" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/just-cabins.png" alt="" aria-hidden="true" style="height:44px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="162" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/jam-group.png" alt="" aria-hidden="true" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="119" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/manaaki-ora.png" alt="" aria-hidden="true" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="104" height="80" loading="lazy" decoding="async">
     </div>
   </div>
 </div>
 <div class="cbar">
   <div>
-    <h3>No app download needed for site sign-in.</h3>
+    <h2>No app download needed for site sign-in.</h2>
     <p>Visitors and contractors just use their phone camera to scan the QR code.</p>
   </div>
   <a href="book.html" class="btn btn-dark">See It in Action</a>
@@ -373,7 +379,7 @@
 <div class="sec dark2" id="about">
   <div class="v-wrap">
     <div class="photo-box">
-      <img src="images/vanessa.jpg" alt="Vanessa Crafts">
+      <img src="images/vanessa.jpg" alt="Vanessa Crafts" width="900" height="900" loading="lazy" decoding="async">
     </div>
     <div>
       <span class="stag">Co-Founder · Vanessa Crafts</span>

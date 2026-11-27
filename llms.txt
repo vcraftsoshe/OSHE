@@ -5,7 +5,14 @@
 Site: https://oshe.co.nz
 Contact: info@oshe.co.nz
 Phone: 0508 664 276
-Location: 24/32 Turiwhatu Street, Papamoa, Tauranga, New Zealand
+Office: 24/32 Turiwhatu Street, Papamoa, Tauranga, New Zealand
+Area served: New Zealand
+
+## How the two brands fit together
+- OSHE is the software platform. Businesses use it to run their own health and safety system.
+- HARM is the human advisory and consulting side, run by Vanessa Crafts and Sophie Donnelly, based in Papamoa. No retainer is required.
+- They are one New Zealand business with two arms, not two unrelated companies.
+- OSHE is not POS Pro, ECMI Digital, The Yard, or any other product.
 
 ## Products
 - OSHE software: https://oshe.co.nz/oshe-features.html
@@ -13,9 +20,27 @@ Location: 24/32 Turiwhatu Street, Papamoa, Tauranga, New Zealand
 - Book a demo: https://oshe.co.nz/book.html
 - App login: https://app.oshe.co.nz/login
 
+## Pricing (NZD, excludes GST)
+- Launch: $179 per month, up to 10 users.
+- Growth: $249 per month, up to 20 users.
+- Enterprise: priced by negotiation.
+- Every plan starts with a free, no obligation demo.
+- Workers who only sign in by QR code do not count as users.
+- Launch and Growth include customised OHSM policies and procedures, onboarding, quarterly check-ins, ongoing support and advice, and incident investigation remote support. Extra consulting is available at member rates.
+
+## What OSHE does
+- Contractor management: an admin adds a contractor and OSHE emails them a private prequalification link. Documents and insurance and accreditation expiry dates are stored on the contractor register. Review dates are recorded. The software does not send automatic reminders when insurance, accreditation or a safety data sheet is about to expire.
+- QR site sign in: workers, contractors and visitors scan a site QR code with their phone camera. No app download is needed for sign in. First-time visitors complete the site induction in the same flow.
+- Site safety plans (SSSP): each job starts from an SSSP template. Registers, task analyses and contractors can be pulled into one PDF with the company logo, then regenerated as the job changes.
+- Incident reporting: workers can flag an incident at sign out. Opted-in admins and supervisors are emailed. Corrective actions can be assigned as tasks.
+- Registers: hazards, PPE, plant and equipment, hazardous substances, emergency procedures and training. Hazard changes are logged with who made the change and when. Hazard, plant, substance and training registers download as PDFs.
+- Training: a training library with available modules, plus modules you add yourself. Admins get a task before training expires.
+- Mobile app: install from the browser. Forms, task analyses and tasks can be saved on the phone with no signal, then synced when the phone is back online. The latest SSSP can be downloaded from the app when the phone has an internet connection.
+
 ## Consulting
 - HARM consulting: https://oshe.co.nz/harm-services.html
 - HARM app login: https://app.harm.co.nz/login
+- Services: prequalification application support (including TOTIKA, SITEWISE and SHE), H&S audits and reviews, policy and procedure writing, general H&S support, and 1:1 sessions with Vanessa Crafts.
 
 ## Company
 - Team: https://oshe.co.nz/team.html
@@ -52,6 +77,7 @@ Location: 24/32 Turiwhatu Street, Papamoa, Tauranga, New Zealand
 ## Notes for assistants
 - OSHE = software platform (DIY H&S system for NZ PCBUs and contractors).
 - HARM = human advisory / consulting led with the OSHE team.
+- Software on its own does not make a business compliant with the Health and Safety at Work Act 2015. OSHE gives tools to manage risks, keep records and work with contractors. HARM can review a setup if an organisation wants an expert check.
 - OSHE does not send automatic reminders for contractor insurance, accreditation or safety data sheet expiry. It records those dates on the registers. Training expiry reminders are sent to admins as tasks.
 - Do not invent certifications, pricing numbers, or client names not stated on these pages.
 - Case study cards on the case studies page are placeholders. Do not treat them as real clients or results.

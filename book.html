@@ -21,6 +21,7 @@
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Space+Mono:wght@400;700&display=swap">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <!-- Google Analytics -->
@@ -31,6 +32,17 @@
   gtag('js', new Date());
   gtag('config', 'G-87TYPWRP4N');
 </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Book a Call",
+  "url": "https://oshe.co.nz/book.html",
+  "description": "Book a free OSHE demo or a HARM consulting call. Tell us about your site and we will get back to you within 12 hours.",
+  "isPartOf": { "@id": "https://oshe.co.nz/#website" }
+}
+</script>
 </head>
 <body class="t-book">
 
@@ -39,7 +51,7 @@
   <div class="popup">
     <button class="popup-close" onclick="closeTrialPopup()">&times;</button>
     <div class="ptag popup-tag">Free Trial</div>
-    <h2>Let's get you started.</h2>
+    <p class="popup-title">Let's get you started.</p>
     <p class="popup-sub">Fill in your details and we'll send you everything you need within 12 hours.</p>
     <form id="trialForm" action="https://formspree.io/f/xojkdkve" method="POST">
       <input type="hidden" name="_subject" value="New Free Trial Request — OSHE">
@@ -74,7 +86,7 @@
       <button type="submit" class="popup-submit">Request My Free Trial</button>
     </form>
     <div class="success-msg" id="successMsg">
-      <h3>You're on the list!</h3>
+      <p class="popup-success">You're on the list!</p>
       <p>Thanks for your interest. Vanessa or the team will be in touch within 12 hours with your trial details.</p>
     </div>
   </div>
@@ -138,25 +150,25 @@
   <div class="cards">
     <div class="card teal">
       <span class="card-tag">OSHE Software</span>
-      <h3>Book a Demo</h3>
+      <h2>Book a Demo</h2>
       <p>Want to see OSHE before you commit? We will walk you through the platform, answer your questions, and show you how it works for your type of organisation.</p>
       <a href="https://calendly.com/oshenz" target="_blank" class="card-btn">Book a Demo</a>
     </div>
     <div class="card teal">
       <span class="card-tag">OSHE Software</span>
-      <h3>Start a Free Trial</h3>
+      <h2>Start a Free Trial</h2>
       <p>Ready to give it a go? Fill in your details and we will send you everything you need within 12 hours. No credit card, no lock-in.</p>
       <a href="#" class="card-btn trial-btn">Start Free Trial</a>
     </div>
     <div class="card teal">
       <span class="card-tag">OSHE Software</span>
-      <h3>Onboarding Call</h3>
+      <h2>Onboarding Call</h2>
       <p>Already tried the platform and ready to get set up properly? Jump on a call with the team and we will get everything sorted and your people ready to go.</p>
       <a href="https://calendly.com/oshenz" target="_blank" class="card-btn">Book Onboarding</a>
     </div>
     <div class="card harm" style="grid-column:1/-1;">
       <span class="card-tag">HARM Consulting</span>
-      <h3><a href="services/one-to-one-with-vanessa.html" class="card-link">1:1 with Vanessa</a></h3>
+      <h2><a href="services/one-to-one-with-vanessa.html" class="card-link">1:1 with Vanessa</a></h2>
       <p>Need expert H&S advice? Book a focused session with Vanessa Crafts. Bring your challenges and walk away with a clear plan. No sales pitch.</p>
       <a href="https://calendly.com/oshenz" target="_blank" class="card-btn">Book with Vanessa</a>
     </div>

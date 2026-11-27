@@ -21,6 +21,7 @@
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Space+Mono:wght@400;700&display=swap">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <!-- Google Analytics -->
@@ -31,6 +32,28 @@
   gtag('js', new Date());
   gtag('config', 'G-87TYPWRP4N');
 </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://oshe.co.nz/#oshe-software",
+  "name": "OSHE",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web, iOS, Android",
+  "url": "https://oshe.co.nz/oshe-features.html",
+  "description": "See OSHE features for NZ sites: contractor management, inductions, incidents, documents and more.",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://oshe.co.nz/pricing.html",
+    "price": "179",
+    "priceCurrency": "NZD"
+  },
+  "provider": {
+    "@id": "https://oshe.co.nz/#organization"
+  }
+}
+</script>
 </head>
 <body class="t-features">
 
@@ -39,7 +62,7 @@
   <div class="popup">
     <button class="popup-close" onclick="closeTrialPopup()">&times;</button>
     <div class="ptag popup-tag">Free Demo</div>
-    <h2>Let's book your demo.</h2>
+    <p class="popup-title">Let's book your demo.</p>
     <p class="popup-sub">Fill in your details and we'll be in touch to set up a time within 12 hours.</p>
     <form id="trialForm" action="https://formspree.io/f/xojkdkve" method="POST">
       <input type="hidden" name="_subject" value="New Free Demo Request, OSHE">
@@ -54,7 +77,7 @@
       <button type="submit" class="popup-submit">Request My Free Demo</button>
     </form>
     <div class="success-msg" id="successMsg">
-      <h3>Request received!</h3>
+      <p class="popup-success">Request received!</p>
       <p>Thanks for your interest. Vanessa or the team will be in touch within 12 hours to set up your demo.</p>
     </div>
   </div>
@@ -124,7 +147,7 @@
     <div class="iphone">
       <div class="iphone-notch"></div>
       <div class="iphone-screen">
-        <img src="images/app-screenshot.png" alt="OSHE App">
+        <img src="images/app-screenshot.png" alt="OSHE health and safety app open on a phone" width="1320" height="2868" decoding="async">
       </div>
       <div class="iphone-btn"></div>
     </div>
@@ -315,7 +338,7 @@
 
 <div class="cbar">
   <div>
-    <h3>No app download needed for site sign-in.</h3>
+    <h2>No app download needed for site sign-in.</h2>
     <p>Visitors and contractors scan the QR code with their phone camera. No signup, no friction.</p>
   </div>
   <a href="book.html" class="btn btn-dark">See It Live</a>
@@ -323,7 +346,7 @@
 
 <div class="hbar">
   <div>
-    <h3>Need expert H&S advice alongside the software?</h3>
+    <h2>Need expert H&S advice alongside the software?</h2>
     <p>HARM is our consulting arm. Independent, practical, and available when you need it.</p>
   </div>
   <a href="harm-services.html" class="btn-white">See HARM Services</a>
