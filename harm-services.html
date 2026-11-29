@@ -19,13 +19,10 @@
 <link rel="icon" href="/images/brand/favicon-oshe.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/brand/favicon-oshe-32.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Space+Mono:wght@400;700&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="font" href="/fonts/dm-400-normal-lat.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="/fonts/dm-700-normal-lat.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
 <!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-87TYPWRP4N"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -154,10 +151,10 @@
   <div class="hero-bg"></div>
   <div class="hero-copy">
   <h1>When you need a human,<br><span class="accent">not just software.</span></h1>
-  <p>HARM is a specialist H&S consultancy led by Vanessa Crafts with 15+ years across New Zealand industries. Available when you need it, without the overhead of a full-time hire.</p>
+  <p>HARM is a specialist H&amp;S consultancy run by Vanessa Crafts and Sophie Donnelly. Available when you need it, without the overhead of a full-time hire.</p>
   <div class="hero-acts">
-    <a href="https://calendly.com/oshenz" target="_blank" class="btn btn-harm">Book a 1:1 with Vanessa</a>
-    <a href="#services" class="btn btn-outline">What We Do</a>
+    <a href="https://calendly.com/oshenz" target="_blank" rel="noopener" class="btn btn-harm js-book-harm" data-cta="book_harm" data-cta-place="harm_hero">Book a 1:1 with Vanessa</a>
+    <a href="#services" class="cta-alt">See what we do</a>
   </div>
   </div>
   <div class="hero-logo"><img src="/images/brand/harm-tagline.png" alt="HARM, Hazard and Risk Management" width="460" height="420"></div>
@@ -202,12 +199,19 @@
   </div>
 </div>
 
+<div class="cbar" id="harm-faq-cta">
+  <div>
+    <h2>Want straight advice on your H&amp;S setup?</h2>
+    <p>Book a 1:1 with Vanessa. No retainer, no sales pitch.</p>
+  </div>
+  <a href="https://calendly.com/oshenz" target="_blank" rel="noopener" class="btn btn-harm js-book-harm" data-cta="book_harm" data-cta-place="harm_after_faq">Book a 1:1 with Vanessa</a>
+</div>
 <div class="v-strip">
   <div>
     <h3>Not sure where to start? That is what the 1:1 is for.</h3>
     <p>Book a session with Vanessa and walk away with a clear plan.</p>
   </div>
-  <a href="https://calendly.com/oshenz" target="_blank" class="btn-white">Book with Vanessa</a>
+  <a href="https://calendly.com/oshenz" target="_blank" rel="noopener" class="btn-white js-book-harm" data-cta="book_harm" data-cta-place="harm_mid">Book a 1:1 with Vanessa</a>
 </div>
 
 <div class="tbar">
@@ -228,7 +232,7 @@
     <li><a href="harm-services.html">HARM Consulting</a></li>
     <li><a href="pricing.html">Pricing</a></li>
     <li><a href="team.html">Team</a></li>
-    <li><a href="book.html">Book a Demo</a></li>
+    <li><a href="book.html">Book a free demo</a></li>
     <li><a href="case-studies.html">Case studies</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
   </ul>

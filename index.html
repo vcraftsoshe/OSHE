@@ -20,13 +20,11 @@
 <meta property="og:image" content="https://oshe.co.nz/images/og-default.jpg">
 <meta property="og:url" content="https://oshe.co.nz/">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Space+Mono:wght@400;700&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="font" href="/fonts/dm-400-normal-lat.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="/fonts/dm-700-normal-lat.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="images/app-screenshot.webp">
 <link rel="stylesheet" href="css/site.css">
 <!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-87TYPWRP4N"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -178,44 +176,37 @@
 <div class="overlay" id="trialOverlay">
   <div class="popup">
     <button class="popup-close" onclick="closeTrialPopup()">&times;</button>
-    <div class="ptag" style="display:inline-block;margin-bottom:1rem;">Free Demo</div>
-    <p class="popup-title">Let's book your demo.</p>
-    <p class="popup-sub">Fill in your details and we'll be in touch to set up a time within 12 hours.</p>
+    <div class="ptag" style="display:inline-block;margin-bottom:1rem;">Free demo</div>
+    <p class="popup-title" id="demoTitle">Book a free demo</p>
+    <p class="popup-sub">Four short fields. We will be in touch within one working day to set a time.</p>
     <form id="trialForm" action="https://formspree.io/f/xojkdkve" method="POST">
       <input type="hidden" name="_subject" value="New Free Demo Request">
       <input type="hidden" name="_next" value="https://oshe.co.nz/thank-you.html">
-      <div class="form-row">
-        <div class="form-field">
-          <label for="fname">First Name</label>
-          <input type="text" id="fname" name="First Name" placeholder="Jane" required>
-          <span class="field-required">Required</span>
-        </div>
-        <div class="form-field">
-          <label for="lname">Last Name</label>
-          <input type="text" id="lname" name="Last Name" placeholder="Smith" required>
-          <span class="field-required">Required</span>
-        </div>
+      <div class="form-field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="Name" placeholder="Jane Smith" autocomplete="name" required>
+        <span class="field-required">Required</span>
       </div>
       <div class="form-field">
         <label for="email">Email</label>
-        <input type="email" id="email" name="email" placeholder="jane@yourcompany.co.nz" required>
+        <input type="email" id="email" name="email" placeholder="jane@yourcompany.co.nz" autocomplete="email" required>
         <span class="field-required">Required</span>
       </div>
       <div class="form-field">
         <label for="phone">Phone</label>
-        <input type="tel" id="phone" name="Phone" placeholder="021 000 0000" required>
+        <input type="tel" id="phone" name="Phone" placeholder="021 000 0000" autocomplete="tel" required>
         <span class="field-required">Required</span>
       </div>
       <div class="form-field">
-        <label for="company">Company Name</label>
-        <input type="text" id="company" name="Company" placeholder="Your company" required>
+        <label for="company">Company</label>
+        <input type="text" id="company" name="Company" placeholder="Your company" autocomplete="organization" required>
         <span class="field-required">Required</span>
       </div>
-      <button type="submit" class="popup-submit">Request My Free Demo</button>
+      <button type="submit" class="popup-submit">Send my request</button>
     </form>
     <div class="success-msg" id="successMsg">
-      <p class="popup-success">Request received!</p>
-      <p>Thanks for your interest. Vanessa or the team will be in touch within 12 hours to set up your demo.</p>
+      <p class="popup-success">Thanks, we have your request.</p>
+      <p>Vanessa or someone from the team will be in touch within one working day to set up a time. You can close this window.</p>
     </div>
   </div>
 </div>
@@ -274,17 +265,16 @@
     <div>
       <h1 class="hero-tag">Health and Safety Software NZ, plus expert consulting</h1>
       <p class="hero-headline">
-        Your safety system<br>
-        is B.S.<br>
-        <span class="accent">Let's fix that.</span>
+        Stop chasing site paperwork.<br>
+        <span class="accent">Run H&amp;S from one place.</span>
       </p>
+      <p class="hero-kicker">Your safety system is B.S. Let's fix that.</p>
       <p class="hero-sub">
-        OSHE is a DIY H&amp;S platform you can run yourself. HARM is for when you want an expert in your corner. Use one or use both. Either way, H&amp;S gets sorted.
+        OSHE is software for QR sign in, site safety plans, contractors and incidents, built for New Zealand sites. HARM is expert help when you want a person involved.
       </p>
       <div class="hero-actions">
-        <a href="#" class="btn btn-teal js-open-demo">Book Free Demo</a>
-        <a href="https://calendly.com/oshenz" target="_blank" class="btn btn-outline">Book a 1:1 with Vanessa</a>
-        <a href="#how-it-works" class="btn btn-outline">See How It Works</a>
+        <a href="#" class="btn btn-teal js-open-demo" data-cta="book_demo" data-cta-place="home_hero">Book a free demo</a>
+        <a href="https://calendly.com/oshenz" target="_blank" rel="noopener" class="cta-alt js-book-harm" data-cta="book_harm" data-cta-place="home_hero">or book a HARM 1:1</a>
       </div>
       <div class="hero-stats">
         <div class="stat"><p class="count" data-target="80" data-suffix="%">0%</p><p>on average, increase in incidents reported</p></div>
@@ -296,7 +286,7 @@
       <div class="iphone">
         <div class="iphone-notch"></div>
         <div class="iphone-screen">
-          <img src="images/app-screenshot.png" alt="OSHE health and safety app open on a phone" width="1320" height="2868" decoding="async">
+          <img src="images/app-screenshot.webp" alt="OSHE health and safety app open on a phone" width="720" height="1564" decoding="async">
         </div>
         <div class="iphone-btn"></div>
       </div>
@@ -334,38 +324,38 @@
   <p class="trusted-label">Trusted By</p>
   <div style="overflow:hidden;width:100%;position:relative;">
     <div style="display:flex;align-items:center;gap:4rem;animation:scroll 52s linear infinite;width:max-content;">
-      <img src="images/clients/sabre-construction.png" alt="Sabre Construction" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="257" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/stroud-homes.png" alt="Stroud Homes" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="229" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/p3-earthworks.png" alt="P3 Earthworks" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="317" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/topdrill.png" alt="Topdrill" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="71" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/ddl-goodrick.png" alt="DDL and Goodrick Contracting" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="478" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/perry-geotech.png" alt="Perry Geotech" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="268" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/bmc.png" alt="BMC" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="172" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/pro-drill.png" alt="Pro Drill" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="367" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/reside-construction.png" alt="Reside Construction" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="167" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/homes-for-living.png" alt="Homes for Living" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="309" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/letts-construction.png" alt="Letts Construction" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="214" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/waikato-ready-mix.png" alt="Waikato Ready Mix" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="332" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/east-coast-civil.png" alt="East Coast Civil" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="295" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/just-cabins.png" alt="Just Cabins" style="height:44px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="162" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/jam-group.png" alt="JAM Group" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="119" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/manaaki-ora.png" alt="Manaaki Ora Trust" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="104" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/sabre-construction.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="257" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/stroud-homes.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="229" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/p3-earthworks.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="317" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/topdrill.png" alt="" aria-hidden="true" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="71" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/ddl-goodrick.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="478" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/perry-geotech.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="268" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/bmc.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="172" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/pro-drill.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="367" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/reside-construction.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="167" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/homes-for-living.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="309" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/letts-construction.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="214" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/waikato-ready-mix.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="332" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/east-coast-civil.png" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="295" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/just-cabins.png" alt="" aria-hidden="true" style="height:44px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="162" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/jam-group.png" alt="" aria-hidden="true" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="119" height="80" loading="lazy" decoding="async">
-      <img src="images/clients/manaaki-ora.png" alt="" aria-hidden="true" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="104" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/sabre-construction.webp" alt="Sabre Construction" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="257" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/stroud-homes.webp" alt="Stroud Homes" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="229" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/p3-earthworks.webp" alt="P3 Earthworks" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="317" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/topdrill.webp" alt="Topdrill" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="71" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/ddl-goodrick.webp" alt="DDL and Goodrick Contracting" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="478" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/perry-geotech.webp" alt="Perry Geotech" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="268" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/bmc.webp" alt="BMC" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="172" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/pro-drill.webp" alt="Pro Drill" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="367" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/reside-construction.webp" alt="Reside Construction" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="167" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/homes-for-living.webp" alt="Homes for Living" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="309" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/letts-construction.webp" alt="Letts Construction" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="214" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/waikato-ready-mix.webp" alt="Waikato Ready Mix" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="332" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/east-coast-civil.webp" alt="East Coast Civil" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="295" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/just-cabins.webp" alt="Just Cabins" style="height:44px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="162" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/jam-group.webp" alt="JAM Group" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="119" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/manaaki-ora.webp" alt="Manaaki Ora Trust" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="104" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/sabre-construction.webp" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="257" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/stroud-homes.webp" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="229" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/p3-earthworks.webp" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="317" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/topdrill.webp" alt="" aria-hidden="true" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="71" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/ddl-goodrick.webp" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="478" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/perry-geotech.webp" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="268" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/bmc.webp" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="172" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/pro-drill.webp" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="367" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/reside-construction.webp" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="167" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/homes-for-living.webp" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="309" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/letts-construction.webp" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="214" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/waikato-ready-mix.webp" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="332" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/east-coast-civil.webp" alt="" aria-hidden="true" style="height:40px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="295" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/just-cabins.webp" alt="" aria-hidden="true" style="height:44px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="162" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/jam-group.webp" alt="" aria-hidden="true" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="119" height="80" loading="lazy" decoding="async">
+      <img src="images/clients/manaaki-ora.webp" alt="" aria-hidden="true" style="height:52px;width:auto;opacity:0.6;filter:grayscale(100%) brightness(2);" width="104" height="80" loading="lazy" decoding="async">
     </div>
   </div>
 </div>
@@ -374,12 +364,12 @@
     <h2>No app download needed for site sign-in.</h2>
     <p>Visitors and contractors just use their phone camera to scan the QR code.</p>
   </div>
-  <a href="book.html" class="btn btn-dark">See It in Action</a>
+  <a href="#" class="btn btn-dark js-open-demo" data-cta="book_demo" data-cta-place="home_qr_cbar">Book a free demo</a>
 </div>
 <div class="sec dark2" id="about">
   <div class="v-wrap">
     <div class="photo-box">
-      <img src="images/vanessa.jpg" alt="Vanessa Crafts" width="900" height="900" loading="lazy" decoding="async">
+      <img src="images/vanessa.webp" alt="Vanessa Crafts" width="900" height="900" loading="lazy" decoding="async">
     </div>
     <div>
       <span class="stag">Co-Founder · Vanessa Crafts</span>
@@ -388,7 +378,7 @@
       <p class="body-t">Vanessa Crafts is co-founder of both OSHE and HARM, with over 15 years in health and safety working with New Zealand businesses across trades, social services, and beyond. Together with co-founder Sophie, they bring a combined 30 years of real-world H&amp;S experience. Their approach is direct, practical, and grounded in what actually works on the ground.</p>
       <p class="body-t" style="margin-top:1rem;">Vanessa leads HARM consulting personally and is available for 1:1 sessions with business owners who want honest, expert eyes on their setup.</p>
       <div style="display:flex;gap:1rem;margin-top:2rem;flex-wrap:wrap;align-items:center;">
-        <a href="https://calendly.com/oshenz" target="_blank" class="btn btn-teal">Book a 1:1 with Vanessa</a>
+        <a data-cta="book_harm" data-cta-place="home_about" href="https://calendly.com/oshenz" target="_blank" rel="noopener" class="js-book-harm btn btn-harm">Book a 1:1 with Vanessa</a>
         <a href="https://www.linkedin.com/in/vanessa-crafts-74143198/" target="_blank" class="tlink">Vanessa on LinkedIn</a>
       </div>
     </div>
@@ -413,7 +403,7 @@
         <li>Member rates for consulting services, site reviews, Totika advisory services, and more</li>
         <li>Up to 10 users</li>
       </ul>
-      <a href="#" class="pbtn js-open-demo">Book a Demo</a>
+      <a href="#" class="pbtn js-open-demo" data-cta="book_demo" data-cta-place="home_pricing">Book a free demo</a>
     </div>
     <div class="pcard ft">
       <div class="pplan">Growth</div>
@@ -425,7 +415,7 @@
         <li>Up to 20 users</li>
         <li>Your logo displayed on all forms</li>
       </ul>
-      <a href="#" class="pbtn js-open-demo">Book a Demo</a>
+      <a href="#" class="pbtn js-open-demo" data-cta="book_demo" data-cta-place="home_pricing">Book a free demo</a>
     </div>
     <div class="pcard">
       <div class="pplan">Enterprise</div>
@@ -437,7 +427,7 @@
         <li>Unlimited users</li>
         <li>Customised to suit your business</li>
       </ul>
-      <a href="book.html" class="pbtn">Talk to Vanessa</a>
+      <a href="https://calendly.com/oshenz" target="_blank" rel="noopener" class="pbtn js-book-harm" data-cta="book_harm" data-cta-place="home_enterprise">Talk to Vanessa</a>
     </div>
   </div>
   <div style="text-align:center;margin-top:2rem;">
@@ -450,7 +440,7 @@
   <p class="sub">Our team can help you get OSHE configured and your people ready to go. Whether it's an onboarding call or ongoing support, we've got you covered.</p>
   <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
     <a href="book.html" class="btn btn-teal">Book an Onboarding Call</a>
-    <a href="book.html" class="btn btn-outline">Book a Demo</a>
+    <a href="book.html" class="btn btn-outline">Book a free demo</a>
   </div>
 </div>
 <div class="sec dark2" id="faq">
@@ -472,8 +462,8 @@
     <h2>Book a free demo or talk to Vanessa direct.</h2>
     <p>No obligation, no pressure. We'll walk you through the platform based on your business, or book a session with Vanessa to get honest advice on your H&amp;S setup first.</p>
     <div class="cta-acts">
-      <a href="#" class="btn btn-teal js-open-demo">Book Free Demo</a>
-      <a href="https://calendly.com/oshenz" target="_blank" class="btn btn-harm">Book a 1:1 with Vanessa</a>
+      <a href="#" class="btn btn-teal js-open-demo" data-cta="book_demo" data-cta-place="home_footer">Book a free demo</a>
+      <a href="https://calendly.com/oshenz" target="_blank" rel="noopener" class="cta-alt js-book-harm" data-cta="book_harm" data-cta-place="home_footer">or book a HARM 1:1</a>
     </div>
   </div>
 </div>
@@ -489,9 +479,9 @@
       <div class="hc"><h3><a href="services/general-hs-support.html" class="card-link">General H&amp;S Support</a></h3><p>Notifiable events, incident investigations, and situations where you need someone who has been there before.</p></div>
       <div class="hc hc-feature" style="grid-column:1/-1;"><h3><a href="services/one-to-one-with-vanessa.html" class="card-link">1:1 with Vanessa</a></h3><p>A focused session with Vanessa Crafts. Bring your challenges. Walk away with a clear plan and honest advice.</p></div>
     </div>
-    <div style="margin-top:2.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
-      <a href="harm-services.html" class="btn btn-harm">See All HARM Services</a>
-      <a href="https://calendly.com/oshenz" target="_blank" class="btn btn-outline">Book a 1:1 with Vanessa</a>
+    <div style="margin-top:2.5rem;display:flex;gap:1rem;flex-wrap:wrap;align-items:center;">
+      <a data-cta="book_harm" data-cta-place="home_harm_block" href="https://calendly.com/oshenz" target="_blank" rel="noopener" class="js-book-harm btn btn-harm">Book a 1:1 with Vanessa</a>
+      <a href="harm-services.html" class="cta-alt">See all HARM services</a>
     </div>
     <div class="harm-note">
       <p><strong>Prequalification support</strong> available for SHE, TOTIKA, SITEWISE and more.</p>
@@ -503,7 +493,7 @@
     <h3>Not sure where to start? That is what the 1:1 is for.</h3>
     <p>Book a session with Vanessa and walk away with a clear plan.</p>
   </div>
-  <a href="https://calendly.com/oshenz" target="_blank" class="btn btn-white">Book with Vanessa</a>
+  <a data-cta="book_harm" href="https://calendly.com/oshenz" target="_blank" rel="noopener" class="js-book-harm btn btn-white" data-cta-place="home_harm_bar">Book a 1:1 with Vanessa</a>
 </div>
 <footer>
   <div>
@@ -515,7 +505,7 @@
     <li><a href="harm-services.html">HARM Consulting</a></li>
     <li><a href="pricing.html">Pricing</a></li>
     <li><a href="team.html">Team</a></li>
-    <li><a href="book.html">Book a Demo</a></li>
+    <li><a href="book.html">Book a free demo</a></li>
     <li><a href="blog.html">Blog</a></li>
     <li><a href="case-studies.html">Case studies</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
@@ -557,44 +547,6 @@
   }
   document.addEventListener('DOMContentLoaded', function() {
     setTimeout(runCountUp, 800);
-  });
-  document.querySelectorAll('.js-open-demo').forEach(btn => {
-    btn.addEventListener('click', e => { e.preventDefault(); openTrialPopup(); });
-  });
-  function openTrialPopup() {
-    document.getElementById('trialOverlay').classList.add('open');
-    document.body.style.overflow = 'hidden';
-  }
-  function closeTrialPopup() {
-    document.getElementById('trialOverlay').classList.remove('open');
-    document.body.style.overflow = '';
-  }
-  document.getElementById('trialOverlay').addEventListener('click', function(e) {
-    if (e.target === this) closeTrialPopup();
-  });
-  const form = document.getElementById('trialForm');
-  form.addEventListener('submit', async function(e) {
-    e.preventDefault();
-    const btn = form.querySelector('.popup-submit');
-    btn.textContent = 'Sending...';
-    btn.disabled = true;
-    try {
-      const res = await fetch(form.action, {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { 'Accept': 'application/json' }
-      });
-      if (res.ok) {
-        form.style.display = 'none';
-        document.getElementById('successMsg').style.display = 'block';
-      } else {
-        btn.textContent = 'Something went wrong. Try again.';
-        btn.disabled = false;
-      }
-    } catch {
-      btn.textContent = 'Something went wrong. Try again.';
-      btn.disabled = false;
-    }
   });
 </script>
 </html>

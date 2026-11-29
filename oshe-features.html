@@ -19,13 +19,11 @@
 <link rel="icon" href="/images/brand/favicon-oshe.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/brand/favicon-oshe-32.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Space+Mono:wght@400;700&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="font" href="/fonts/dm-400-normal-lat.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="/fonts/dm-700-normal-lat.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="images/app-screenshot.webp">
 <link rel="stylesheet" href="css/site.css">
 <!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-87TYPWRP4N"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -62,23 +60,36 @@
   <div class="popup">
     <button class="popup-close" onclick="closeTrialPopup()">&times;</button>
     <div class="ptag popup-tag">Free Demo</div>
-    <p class="popup-title">Let's book your demo.</p>
-    <p class="popup-sub">Fill in your details and we'll be in touch to set up a time within 12 hours.</p>
+    <p class="popup-title" id="demoTitle">Book a free demo</p>
+    <p class="popup-sub">Four short fields. We will be in touch within one working day to set a time.</p>
     <form id="trialForm" action="https://formspree.io/f/xojkdkve" method="POST">
-      <input type="hidden" name="_subject" value="New Free Demo Request, OSHE">
+      <input type="hidden" name="_subject" value="New Free Demo Request">
       <input type="hidden" name="_next" value="https://oshe.co.nz/thank-you.html">
-      <div class="form-row">
-        <div class="form-field"><label for="fname">First Name</label><input type="text" id="fname" name="First Name" placeholder="Jane" required><span class="field-required">Required</span></div>
-        <div class="form-field"><label for="lname">Last Name</label><input type="text" id="lname" name="Last Name" placeholder="Smith" required><span class="field-required">Required</span></div>
+      <div class="form-field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="Name" placeholder="Jane Smith" autocomplete="name" required>
+        <span class="field-required">Required</span>
       </div>
-      <div class="form-field"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="jane@yourcompany.co.nz" required><span class="field-required">Required</span></div>
-      <div class="form-field"><label for="phone">Phone</label><input type="tel" id="phone" name="Phone" placeholder="021 000 0000" required><span class="field-required">Required</span></div>
-      <div class="form-field"><label for="company">Company Name</label><input type="text" id="company" name="Company" placeholder="Your company" required><span class="field-required">Required</span></div>
-      <button type="submit" class="popup-submit">Request My Free Demo</button>
+      <div class="form-field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="jane@yourcompany.co.nz" autocomplete="email" required>
+        <span class="field-required">Required</span>
+      </div>
+      <div class="form-field">
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="Phone" placeholder="021 000 0000" autocomplete="tel" required>
+        <span class="field-required">Required</span>
+      </div>
+      <div class="form-field">
+        <label for="company">Company</label>
+        <input type="text" id="company" name="Company" placeholder="Your company" autocomplete="organization" required>
+        <span class="field-required">Required</span>
+      </div>
+      <button type="submit" class="popup-submit">Send my request</button>
     </form>
     <div class="success-msg" id="successMsg">
-      <p class="popup-success">Request received!</p>
-      <p>Thanks for your interest. Vanessa or the team will be in touch within 12 hours to set up your demo.</p>
+      <p class="popup-success">Thanks, we have your request.</p>
+      <p>Vanessa or someone from the team will be in touch within one working day to set up a time. You can close this window.</p>
     </div>
   </div>
 </div>
@@ -139,7 +150,7 @@
       <h1>Every feature your site needs.<br><span class="accent">Built for the people doing the work.</span></h1>
     <p>Nine core features. One platform. Works on any device and simple enough that your whole team will use it from day one. (There is a lot more under the hood too.)</p>
     <div class="acts">
-      <a href="#" class="btn btn-teal js-open-demo">Book Free Demo</a>
+      <a href="#" class="btn btn-teal js-open-demo" data-cta="book_demo" data-cta-place="features_hero">Book a free demo</a>
       <a href="pricing.html" class="btn btn-outline">See Pricing</a>
     </div>
   </div>
@@ -147,7 +158,7 @@
     <div class="iphone">
       <div class="iphone-notch"></div>
       <div class="iphone-screen">
-        <img src="images/app-screenshot.png" alt="OSHE health and safety app open on a phone" width="1320" height="2868" decoding="async">
+        <img src="images/app-screenshot.webp" alt="OSHE health and safety app open on a phone" width="720" height="1564" decoding="async">
       </div>
       <div class="iphone-btn"></div>
     </div>
@@ -341,7 +352,7 @@
     <h2>No app download needed for site sign-in.</h2>
     <p>Visitors and contractors scan the QR code with their phone camera. No signup, no friction.</p>
   </div>
-  <a href="book.html" class="btn btn-dark">See It Live</a>
+  <a href="#" class="btn btn-dark js-open-demo" data-cta="book_demo" data-cta-place="features_qr_cbar">Book a free demo</a>
 </div>
 
 <div class="hbar">
@@ -358,7 +369,7 @@
     <h2>See all nine core features in a free demo.</h2>
     <p>No obligation, no pressure. We'll walk you through the platform based on your business and answer any questions you have.</p>
     <div class="cta-acts">
-      <a href="#" class="btn btn-teal js-open-demo">Book Free Demo</a>
+      <a href="#" class="btn btn-teal js-open-demo" data-cta="book_demo" data-cta-place="features_footer">Book a free demo</a>
       <a href="pricing.html" class="btn btn-outline">See Pricing</a>
     </div>
   </div>
@@ -374,7 +385,7 @@
     <li><a href="harm-services.html">HARM Consulting</a></li>
     <li><a href="pricing.html">Pricing</a></li>
     <li><a href="team.html">Team</a></li>
-    <li><a href="book.html">Book a Demo</a></li>
+    <li><a href="book.html">Book a free demo</a></li>
     <li><a href="case-studies.html">Case studies</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
   </ul>
@@ -401,43 +412,5 @@
     document.getElementById('mobileMenu').classList.toggle('open');
     document.body.style.overflow = document.getElementById('mobileMenu').classList.contains('open') ? 'hidden' : '';
   }
-  document.querySelectorAll('.js-open-demo').forEach(btn => {
-    btn.addEventListener('click', e => { e.preventDefault(); openTrialPopup(); });
-  });
-  function openTrialPopup() {
-    document.getElementById('trialOverlay').classList.add('open');
-    document.body.style.overflow = 'hidden';
-  }
-  function closeTrialPopup() {
-    document.getElementById('trialOverlay').classList.remove('open');
-    document.body.style.overflow = '';
-  }
-  document.getElementById('trialOverlay').addEventListener('click', function(e) {
-    if (e.target === this) closeTrialPopup();
-  });
-  const form = document.getElementById('trialForm');
-  form.addEventListener('submit', async function(e) {
-    e.preventDefault();
-    const btn = form.querySelector('.popup-submit');
-    btn.textContent = 'Sending...';
-    btn.disabled = true;
-    try {
-      const res = await fetch(form.action, {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { 'Accept': 'application/json' }
-      });
-      if (res.ok) {
-        form.style.display = 'none';
-        document.getElementById('successMsg').style.display = 'block';
-      } else {
-        btn.textContent = 'Something went wrong. Try again.';
-        btn.disabled = false;
-      }
-    } catch {
-      btn.textContent = 'Something went wrong. Try again.';
-      btn.disabled = false;
-    }
-  });
 </script>
 </html>
