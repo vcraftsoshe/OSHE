@@ -64,6 +64,12 @@
     '<div class="ptag" style="display:inline-block;margin-bottom:1rem;">Free demo</div>'+
     '<p class="popup-title" id="demoTitle">Book a free demo</p>'+
     '<p class="popup-sub">Four short fields. We will be in touch within one working day to set a time.</p>'+
+    '<p class="next-steps-label">What happens next</p>'+
+    '<ol class="next-steps" aria-label="What happens next">'+
+    '<li><span class="ns-n">1</span><span class="ns-t">Send four short fields.</span></li>'+
+    '<li><span class="ns-n">2</span><span class="ns-t">We get back to you within one working day.</span></li>'+
+    '<li><span class="ns-n">3</span><span class="ns-t">We walk you through OSHE for your kind of work, with no obligation to sign up.</span></li>'+
+    '</ol>'+
     '<form id="trialForm" action="https://formspree.io/f/xojkdkve" method="POST">'+
     '<input type="hidden" name="_subject" value="New Free Demo Request">'+
     '<input type="hidden" name="_next" value="https://oshe.co.nz/thank-you.html">'+
@@ -173,11 +179,12 @@
     }
     document.body.appendChild(bar);
     function updateSticky(){
-      var show=window.scrollY > 360;
-      var heroCta=document.querySelector('.hero-actions .btn.js-open-demo, .hero-acts .btn, .page .primary-card .js-open-demo, .cta-box .btn.js-open-demo');
+      var show=window.scrollY > 80;
+      var heroCta=document.querySelector('.hero-actions .btn.js-open-demo, .hero-acts .btn-harm, .hero-acts .btn-teal, .page .primary-card .js-open-demo, .cta-box .btn.js-open-demo');
       if(heroCta && !bar.contains(heroCta)){
         var r=heroCta.getBoundingClientRect();
-        if(r.top < window.innerHeight - 60 && r.bottom > 40) show=false;
+        // Hide only while the first-screen button is fully on screen. Show as soon as it starts to leave.
+        if(r.top >= 40 && r.bottom <= window.innerHeight - 40) show=false;
       }
       bar.classList.toggle('is-visible', show);
       document.body.classList.toggle('has-sticky-cta', show);

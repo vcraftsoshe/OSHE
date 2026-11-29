@@ -115,7 +115,13 @@
     <div class="ptag popup-tag">Free Demo</div>
     <p class="popup-title" id="demoTitle">Book a free demo</p>
     <p class="popup-sub">Four short fields. We will be in touch within one working day to set a time.</p>
-    <form id="trialForm" action="https://formspree.io/f/xojkdkve" method="POST">
+        <p class="next-steps-label">What happens next</p>
+    <ol class="next-steps" aria-label="What happens next">
+      <li><span class="ns-n">1</span><span class="ns-t">Send four short fields.</span></li>
+      <li><span class="ns-n">2</span><span class="ns-t">We get back to you within one working day.</span></li>
+      <li><span class="ns-n">3</span><span class="ns-t">We walk you through OSHE for your kind of work, with no obligation to sign up.</span></li>
+    </ol>
+<form id="trialForm" action="https://formspree.io/f/xojkdkve" method="POST">
       <input type="hidden" name="_subject" value="New Free Demo Request">
       <input type="hidden" name="_next" value="https://oshe.co.nz/thank-you.html">
       <div class="form-field">
@@ -199,6 +205,12 @@
   <div class="ptag">OSHE Pricing</div>
   <h1>Simple pricing.<br><span class="accent">No surprises. No add-on costs.</span></h1>
   <p>See OSHE in action with a free, no-obligation demo. Additional consulting available at member rates.</p>
+  <div class="hero-acts" style="margin-top:1.8rem;">
+    <div class="cta-action-wrap">
+      <a href="#" class="btn btn-teal js-open-demo btn-cta" data-cta="book_demo" data-cta-place="pricing_hero">Book a free demo</a>
+      <p class="cta-reassure">Free, no obligation. We will be in touch within one working day.</p>
+    </div>
+  </div>
 </div>
 <div class="pricing-section">
   <div class="price-grid">
@@ -247,6 +259,13 @@
   <div class="trial-banner" style="margin-top:1.5rem;">
     <p><strong>Free demo on all plans.</strong> See exactly how OSHE would work for your business, no obligation. <a href="#" id="trialBannerLink" class="js-open-demo" data-cta="book_demo" data-cta-place="pricing_banner">Book a free demo</a> and we will be in touch within one working day to set up a time.</p>
   </div>
+</div>
+<div class="cta-band">
+  <div>
+    <h2>See OSHE on your kind of work.</h2>
+    <p>Free, no obligation demo. We will be in touch within one working day.</p>
+  </div>
+  <a href="#" class="btn btn-teal js-open-demo btn-cta" data-cta="book_demo" data-cta-place="pricing_after_plans">Book a free demo</a>
 </div>
 <div class="harm-section">
   <span class="stag">HARM Consulting</span>
@@ -305,7 +324,10 @@
     <h2>Ready to get started?</h2>
     <p>Book a free demo to see OSHE in action, or get in touch with Vanessa to talk through what you need first.</p>
     <div class="cta-acts">
-      <a href="#" class="btn btn-teal js-open-demo" id="ctaTrialBtn" data-cta="book_demo" data-cta-place="pricing_footer">Book a free demo</a>
+      <div class="cta-action-wrap">
+        <a href="#" class="btn btn-teal js-open-demo btn-cta" id="ctaTrialBtn" data-cta="book_demo" data-cta-place="pricing_footer">Book a free demo</a>
+        <p class="cta-reassure">Free, no obligation. We will be in touch within one working day.</p>
+      </div>
       <a href="https://calendly.com/oshenz" target="_blank" rel="noopener" class="cta-alt js-book-harm" data-cta="book_harm" data-cta-place="pricing_footer">or book a HARM 1:1</a>
     </div>
   </div>

@@ -179,7 +179,13 @@
     <div class="ptag" style="display:inline-block;margin-bottom:1rem;">Free demo</div>
     <p class="popup-title" id="demoTitle">Book a free demo</p>
     <p class="popup-sub">Four short fields. We will be in touch within one working day to set a time.</p>
-    <form id="trialForm" action="https://formspree.io/f/xojkdkve" method="POST">
+        <p class="next-steps-label">What happens next</p>
+    <ol class="next-steps" aria-label="What happens next">
+      <li><span class="ns-n">1</span><span class="ns-t">Send four short fields.</span></li>
+      <li><span class="ns-n">2</span><span class="ns-t">We get back to you within one working day.</span></li>
+      <li><span class="ns-n">3</span><span class="ns-t">We walk you through OSHE for your kind of work, with no obligation to sign up.</span></li>
+    </ol>
+<form id="trialForm" action="https://formspree.io/f/xojkdkve" method="POST">
       <input type="hidden" name="_subject" value="New Free Demo Request">
       <input type="hidden" name="_next" value="https://oshe.co.nz/thank-you.html">
       <div class="form-field">
@@ -273,8 +279,11 @@
         OSHE is software for QR sign in, site safety plans, contractors and incidents, built for New Zealand sites. HARM is expert help when you want a person involved.
       </p>
       <div class="hero-actions">
+        <div class="cta-action-wrap">
         <a href="#" class="btn btn-teal js-open-demo" data-cta="book_demo" data-cta-place="home_hero">Book a free demo</a>
-        <a href="https://calendly.com/oshenz" target="_blank" rel="noopener" class="cta-alt js-book-harm" data-cta="book_harm" data-cta-place="home_hero">or book a HARM 1:1</a>
+        <p class="cta-reassure">Free, no obligation. We will be in touch within one working day.</p>
+      </div>
+      <a href="https://calendly.com/oshenz" target="_blank" rel="noopener" class="cta-alt js-book-harm" data-cta="book_harm" data-cta-place="home_hero">or book a HARM 1:1</a>
       </div>
       <div class="hero-stats">
         <div class="stat"><p class="count" data-target="80" data-suffix="%">0%</p><p>on average, increase in incidents reported</p></div>
@@ -316,8 +325,15 @@
     <div class="fc"><div class="fc-num">02</div><h3><a href="services/qr-sign-in.html" class="card-link">QR Sign In and Out</a></h3><p>Workers and visitors scan a QR code with their phone camera. No app needed for site sign-in.</p></div>
     <div class="fc"><div class="fc-num">03</div><h3><a href="services/incident-reporting.html" class="card-link">Incident Reporting</a></h3><p>Workers flag incidents at sign-out. The right people notified instantly. Actions tracked to closure.</p></div>
   </div>
-  <div style="text-align:center;margin-top:2.5rem;">
-    <a href="oshe-features.html" class="btn btn-teal">See All 9 Core Features</a>
+  <div class="cta-band" id="features-cta" style="margin-left:0;margin-right:0;">
+    <div>
+      <h2>See OSHE on your kind of work.</h2>
+      <p>Free, no obligation demo. We will be in touch within one working day.</p>
+    </div>
+    <div class="cta-action-wrap">
+      <a href="#" class="btn btn-teal js-open-demo btn-cta" data-cta="book_demo" data-cta-place="home_features">Book a free demo</a>
+      <a href="oshe-features.html" class="cta-alt" style="margin-top:.7rem;">or see all 9 core features</a>
+    </div>
   </div>
 </div>
 <div class="trusted">
@@ -364,7 +380,7 @@
     <h2>No app download needed for site sign-in.</h2>
     <p>Visitors and contractors just use their phone camera to scan the QR code.</p>
   </div>
-  <a href="#" class="btn btn-dark js-open-demo" data-cta="book_demo" data-cta-place="home_qr_cbar">Book a free demo</a>
+  <div class="cta-action-wrap"><a href="#" class="btn btn-teal js-open-demo btn-cta" data-cta="book_demo" data-cta-place="home_qr_cbar">Book a free demo</a><p class="cta-reassure">Free, no obligation. We will be in touch within one working day.</p></div>
 </div>
 <div class="sec dark2" id="about">
   <div class="v-wrap">
@@ -438,9 +454,10 @@
   <span class="stag">OSHE Consulting</span>
   <h2 class="tt">Need help getting set up?</h2>
   <p class="sub">Our team can help you get OSHE configured and your people ready to go. Whether it's an onboarding call or ongoing support, we've got you covered.</p>
-  <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
-    <a href="book.html" class="btn btn-teal">Book an Onboarding Call</a>
-    <a href="book.html" class="btn btn-outline">Book a free demo</a>
+  <div class="cta-action-wrap" style="margin-top:2rem;">
+    <a href="#" class="btn btn-teal js-open-demo btn-cta" data-cta="book_demo" data-cta-place="home_onboarding">Book a free demo</a>
+    <p class="cta-reassure">Free, no obligation. We will be in touch within one working day.</p>
+    <a href="https://calendly.com/oshenz" target="_blank" rel="noopener" class="cta-alt js-book-harm" data-cta="book_harm" data-cta-place="home_onboarding" style="margin-top:.7rem;">or book an onboarding call</a>
   </div>
 </div>
 <div class="sec dark2" id="faq">
@@ -462,7 +479,10 @@
     <h2>Book a free demo or talk to Vanessa direct.</h2>
     <p>No obligation, no pressure. We'll walk you through the platform based on your business, or book a session with Vanessa to get honest advice on your H&amp;S setup first.</p>
     <div class="cta-acts">
-      <a href="#" class="btn btn-teal js-open-demo" data-cta="book_demo" data-cta-place="home_footer">Book a free demo</a>
+      <div class="cta-action-wrap">
+        <a href="#" class="btn btn-teal js-open-demo btn-cta" data-cta="book_demo" data-cta-place="home_footer">Book a free demo</a>
+        <p class="cta-reassure">Free, no obligation. We will be in touch within one working day.</p>
+      </div>
       <a href="https://calendly.com/oshenz" target="_blank" rel="noopener" class="cta-alt js-book-harm" data-cta="book_harm" data-cta-place="home_footer">or book a HARM 1:1</a>
     </div>
   </div>

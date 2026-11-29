@@ -62,7 +62,13 @@
     <div class="ptag popup-tag">Free Demo</div>
     <p class="popup-title" id="demoTitle">Book a free demo</p>
     <p class="popup-sub">Four short fields. We will be in touch within one working day to set a time.</p>
-    <form id="trialForm" action="https://formspree.io/f/xojkdkve" method="POST">
+        <p class="next-steps-label">What happens next</p>
+    <ol class="next-steps" aria-label="What happens next">
+      <li><span class="ns-n">1</span><span class="ns-t">Send four short fields.</span></li>
+      <li><span class="ns-n">2</span><span class="ns-t">We get back to you within one working day.</span></li>
+      <li><span class="ns-n">3</span><span class="ns-t">We walk you through OSHE for your kind of work, with no obligation to sign up.</span></li>
+    </ol>
+<form id="trialForm" action="https://formspree.io/f/xojkdkve" method="POST">
       <input type="hidden" name="_subject" value="New Free Demo Request">
       <input type="hidden" name="_next" value="https://oshe.co.nz/thank-you.html">
       <div class="form-field">
@@ -150,7 +156,9 @@
       <h1>Every feature your site needs.<br><span class="accent">Built for the people doing the work.</span></h1>
     <p>Nine core features. One platform. Works on any device and simple enough that your whole team will use it from day one. (There is a lot more under the hood too.)</p>
     <div class="acts">
-      <a href="#" class="btn btn-teal js-open-demo" data-cta="book_demo" data-cta-place="features_hero">Book a free demo</a>
+      <div class="cta-action-wrap"><a href="#" class="btn btn-teal js-open-demo btn-cta" data-cta="book_demo" data-cta-place="features_hero">Book a free demo</a>
+        <p class="cta-reassure">Free, no obligation. We will be in touch within one working day.</p>
+      </div>
       <a href="pricing.html" class="btn btn-outline">See Pricing</a>
     </div>
   </div>
@@ -369,7 +377,7 @@
     <h2>See all nine core features in a free demo.</h2>
     <p>No obligation, no pressure. We'll walk you through the platform based on your business and answer any questions you have.</p>
     <div class="cta-acts">
-      <a href="#" class="btn btn-teal js-open-demo" data-cta="book_demo" data-cta-place="features_footer">Book a free demo</a>
+      <div class="cta-action-wrap"><a href="#" class="btn btn-teal js-open-demo btn-cta" data-cta="book_demo" data-cta-place="features_footer">Book a free demo</a><p class="cta-reassure">Free, no obligation. We will be in touch within one working day.</p></div>
       <a href="pricing.html" class="btn btn-outline">See Pricing</a>
     </div>
   </div>
