@@ -949,6 +949,24 @@ footer{background:var(--deeper);border:0;padding-top:3.2rem;padding-bottom:2.4re
 /* =================== TEAM =================== */
 .t-team .hero{padding-top:9rem}
 .t-team .hero p{color:rgba(245,250,249,.82);font-weight:400}
+.t-team .hero-who{margin-top:.85rem;font-weight:500;color:rgba(245,250,249,.9);max-width:36rem;line-height:1.5}
+.t-team .hero-acts{margin-top:1.35rem;display:flex;flex-direction:column;align-items:flex-start;gap:.45rem}
+.t-pricing .pcard .pper{margin-bottom:.45rem;padding-bottom:.2rem;border-bottom:0}
+.t-pricing .pcard .pbtn{margin:0 0 1.15rem}
+.t-pricing .pcard .pfeats{margin-bottom:0;padding-top:.15rem}
+.t-harm .tbar .cta-action-wrap{align-items:flex-start}
+.t-harm .tbar .cta-reassure{color:rgba(245,250,249,.86)}
+.t-harm .tbar .cta-alt{margin-top:.55rem}
+@media(max-width:480px){
+  .t-team .hero{padding-top:6.4rem;padding-bottom:1.7rem}
+  .t-team .hero p{margin-top:.75rem}
+  .t-team .hero-who{margin-top:.65rem}
+  .t-team .hero-acts{margin-top:1.05rem}
+  .t-pricing .hero{padding-top:6.2rem;padding-bottom:1.15rem}
+  .t-pricing .hero .ptag{margin-bottom:1rem}
+  .t-pricing .pricing-section{padding-top:.55rem;padding-left:1.25rem;padding-right:1.25rem}
+  .t-pricing .pcard{padding:1.45rem 1.3rem 1.5rem}
+}
 .founder-card,.tcard{border-radius:var(--r-card) !important;transition:transform .2s,box-shadow .2s}
 .fname,.tname{font-weight:800 !important;text-transform:uppercase;font-size:1.12rem !important}
 .frole,.trole{color:var(--teal) !important}
